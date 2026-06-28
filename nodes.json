@@ -1,0 +1,771 @@
+{
+  "endpoint": "opc.tcp://127.0.0.1:4840/atec2000/sample/",
+  "generatedAt": "2026-06-28T07:49:53.497Z",
+  "browseDepth": 2,
+  "root": {
+    "nodeId": "ns=0;i=85",
+    "browseName": "Objects",
+    "nodeClass": "Object",
+    "children": [
+      {
+        "nodeId": "ns=0;i=23470",
+        "browseName": "Aliases",
+        "nodeClass": "Object",
+        "children": [
+          {
+            "nodeId": "ns=0;i=23476",
+            "browseName": "FindAlias",
+            "nodeClass": "Method",
+            "children": [
+              {
+                "nodeId": "ns=0;i=23477",
+                "browseName": "InputArguments",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=23478",
+                "browseName": "OutputArguments",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=32852",
+            "browseName": "LastChange",
+            "nodeClass": "Variable",
+            "children": []
+          },
+          {
+            "nodeId": "ns=0;i=23488",
+            "browseName": "Topics",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=23494",
+                "browseName": "FindAlias",
+                "nodeClass": "Method"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=23479",
+            "browseName": "TagVariables",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=23485",
+                "browseName": "FindAlias",
+                "nodeClass": "Method"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nodeId": "ns=0;i=31915",
+        "browseName": "Locations",
+        "nodeClass": "Object",
+        "children": []
+      },
+      {
+        "nodeId": "ns=2;s=DemoSignals",
+        "browseName": "2:DemoSignals",
+        "nodeClass": "Object",
+        "children": [
+          {
+            "nodeId": "ns=2;s=RandomDouble",
+            "browseName": "2:RandomDouble",
+            "nodeClass": "Variable",
+            "children": []
+          },
+          {
+            "nodeId": "ns=2;s=RandomInt",
+            "browseName": "2:RandomInt",
+            "nodeClass": "Variable",
+            "children": []
+          },
+          {
+            "nodeId": "ns=2;s=RandomBool",
+            "browseName": "2:RandomBool",
+            "nodeClass": "Variable",
+            "children": []
+          }
+        ]
+      },
+      {
+        "nodeId": "ns=0;i=2253",
+        "browseName": "Server",
+        "nodeClass": "Object",
+        "children": [
+          {
+            "nodeId": "ns=0;i=2254",
+            "browseName": "ServerArray",
+            "nodeClass": "Variable",
+            "children": []
+          },
+          {
+            "nodeId": "ns=0;i=2255",
+            "browseName": "NamespaceArray",
+            "nodeClass": "Variable",
+            "children": []
+          },
+          {
+            "nodeId": "ns=0;i=15004",
+            "browseName": "UrisVersion",
+            "nodeClass": "Variable",
+            "children": []
+          },
+          {
+            "nodeId": "ns=0;i=2256",
+            "browseName": "ServerStatus",
+            "nodeClass": "Variable",
+            "children": [
+              {
+                "nodeId": "ns=0;i=2257",
+                "browseName": "StartTime",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=2258",
+                "browseName": "CurrentTime",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=2259",
+                "browseName": "State",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=2260",
+                "browseName": "BuildInfo",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=2992",
+                "browseName": "SecondsTillShutdown",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=2993",
+                "browseName": "ShutdownReason",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=2267",
+            "browseName": "ServiceLevel",
+            "nodeClass": "Variable",
+            "children": []
+          },
+          {
+            "nodeId": "ns=0;i=12885",
+            "browseName": "EstimatedReturnTime",
+            "nodeClass": "Variable",
+            "children": []
+          },
+          {
+            "nodeId": "ns=0;i=17634",
+            "browseName": "LocalTime",
+            "nodeClass": "Variable",
+            "children": []
+          },
+          {
+            "nodeId": "ns=0;i=2268",
+            "browseName": "ServerCapabilities",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=2269",
+                "browseName": "ServerProfileArray",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=2271",
+                "browseName": "LocaleIdArray",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=2272",
+                "browseName": "MinSupportedSampleRate",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=2735",
+                "browseName": "MaxBrowseContinuationPoints",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=2736",
+                "browseName": "MaxQueryContinuationPoints",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=2737",
+                "browseName": "MaxHistoryContinuationPoints",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=3704",
+                "browseName": "SoftwareCertificates",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=11702",
+                "browseName": "MaxArrayLength",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=11703",
+                "browseName": "MaxStringLength",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=12911",
+                "browseName": "MaxByteStringLength",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=11704",
+                "browseName": "OperationLimits",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=2996",
+                "browseName": "ModellingRules",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=2997",
+                "browseName": "AggregateFunctions",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=15606",
+                "browseName": "RoleSet",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=24095",
+                "browseName": "MaxSessions",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=24096",
+                "browseName": "MaxSubscriptions",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=24097",
+                "browseName": "MaxMonitoredItems",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=24098",
+                "browseName": "MaxSubscriptionsPerSession",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=24104",
+                "browseName": "MaxMonitoredItemsPerSubscription",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=24099",
+                "browseName": "MaxSelectClauseParameters",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=24100",
+                "browseName": "MaxWhereClauseParameters",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=31916",
+                "browseName": "MaxMonitoredItemsQueueSize",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=24101",
+                "browseName": "ConformanceUnits",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=11192",
+                "browseName": "HistoryServerCapabilities",
+                "nodeClass": "Object"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=2274",
+            "browseName": "ServerDiagnostics",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=3706",
+                "browseName": "SessionsDiagnosticsSummary",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=2294",
+                "browseName": "EnabledFlag",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=2295",
+            "browseName": "VendorServerInfo",
+            "nodeClass": "Object",
+            "children": []
+          },
+          {
+            "nodeId": "ns=0;i=2296",
+            "browseName": "ServerRedundancy",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=3709",
+                "browseName": "RedundancySupport",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=11313",
+                "browseName": "RedundantServerArray",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=11715",
+            "browseName": "Namespaces",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=15957",
+                "browseName": "http://opcfoundation.org/UA/",
+                "nodeClass": "Object"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=11492",
+            "browseName": "GetMonitoredItems",
+            "nodeClass": "Method",
+            "children": [
+              {
+                "nodeId": "ns=0;i=11493",
+                "browseName": "InputArguments",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=11494",
+                "browseName": "OutputArguments",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=12873",
+            "browseName": "ResendData",
+            "nodeClass": "Method",
+            "children": [
+              {
+                "nodeId": "ns=0;i=12874",
+                "browseName": "InputArguments",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=12886",
+            "browseName": "RequestServerStateChange",
+            "nodeClass": "Method",
+            "children": [
+              {
+                "nodeId": "ns=0;i=12887",
+                "browseName": "InputArguments",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=12637",
+            "browseName": "ServerConfiguration",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=25706",
+                "browseName": "ApplicationUri",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=25725",
+                "browseName": "ProductUri",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=25707",
+                "browseName": "ApplicationType",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=12710",
+                "browseName": "ServerCapabilities",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=12639",
+                "browseName": "SupportedPrivateKeyFormats",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=12640",
+                "browseName": "MaxTrustListSize",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=12641",
+                "browseName": "MulticastDnsEnabled",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=23597",
+                "browseName": "HasSecureElement",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=13737",
+                "browseName": "UpdateCertificate",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=32296",
+                "browseName": "GetCertificates",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=12740",
+                "browseName": "ApplyChanges",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=25708",
+                "browseName": "CancelChanges",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=12737",
+                "browseName": "CreateSigningRequest",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=12777",
+                "browseName": "GetRejectedList",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=25709",
+                "browseName": "ResetToServerDefaults",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=14053",
+                "browseName": "CertificateGroups",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=32336",
+                "browseName": "TransactionDiagnostics",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=15892",
+                "browseName": "ConfigurationFile",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=18155",
+                "browseName": "KeyCredentialConfiguration",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=24290",
+                "browseName": "UserManagement",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=17732",
+                "browseName": "AuthorizationServices",
+                "nodeClass": "Object"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=19372",
+            "browseName": "ServerLog",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=19373",
+                "browseName": "GetRecords",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=19376",
+                "browseName": "MaxRecords",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=19377",
+                "browseName": "MaxStorageDuration",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=19751",
+                "browseName": "MinimumSeverity",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=17594",
+            "browseName": "Dictionaries",
+            "nodeClass": "Object",
+            "children": []
+          },
+          {
+            "nodeId": "ns=0;i=14443",
+            "browseName": "PublishSubscribe",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=15215",
+                "browseName": "GetSecurityKeys",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=15440",
+                "browseName": "GetSecurityGroup",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=15443",
+                "browseName": "SecurityGroups",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=25440",
+                "browseName": "KeyPushTargets",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=17364",
+                "browseName": "SetSecurityKeys",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=17366",
+                "browseName": "AddConnection",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=17369",
+                "browseName": "RemoveConnection",
+                "nodeClass": "Method"
+              },
+              {
+                "nodeId": "ns=0;i=17371",
+                "browseName": "PublishedDataSets",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=23658",
+                "browseName": "SubscribedDataSets",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=25451",
+                "browseName": "PubSubConfiguration",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=17405",
+                "browseName": "Status",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=17409",
+                "browseName": "Diagnostics",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=23678",
+                "browseName": "PubSubCapablities",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=23685",
+                "browseName": "DataSetClasses",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=17481",
+                "browseName": "SupportedTransportProfiles",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=25480",
+                "browseName": "DefaultDatagramPublisherId",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=25481",
+                "browseName": "ConfigurationVersion",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32403",
+                "browseName": "DefaultSecurityKeyServices",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32404",
+                "browseName": "ConfigurationProperties",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=24226",
+            "browseName": "Resources",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=16706",
+                "browseName": "ManagedApplications",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=19378",
+                "browseName": "Logs",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=24227",
+                "browseName": "Communication",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=29878",
+                "browseName": "ProvisionableDevice",
+                "nodeClass": "Object"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=32637",
+            "browseName": "DefaultHAConfiguration",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=32638",
+                "browseName": "AggregateConfiguration",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=32643",
+                "browseName": "AggregateFunctions",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=32644",
+                "browseName": "Stepped",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32645",
+                "browseName": "Definition",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32646",
+                "browseName": "MaxTimeInterval",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32647",
+                "browseName": "MinTimeInterval",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32648",
+                "browseName": "ExceptionDeviation",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32649",
+                "browseName": "ExceptionDeviationFormat",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32650",
+                "browseName": "StartOfArchive",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32656",
+                "browseName": "StartOfOnlineArchive",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32682",
+                "browseName": "ServerTimestampSupported",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32752",
+                "browseName": "MaxTimeStoredValues",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32753",
+                "browseName": "MaxCountStoredValues",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=32754",
+            "browseName": "DefaultHEConfiguration",
+            "nodeClass": "Object",
+            "children": [
+              {
+                "nodeId": "ns=0;i=32755",
+                "browseName": "EventTypes",
+                "nodeClass": "Object"
+              },
+              {
+                "nodeId": "ns=0;i=32756",
+                "browseName": "StartOfArchive",
+                "nodeClass": "Variable"
+              },
+              {
+                "nodeId": "ns=0;i=32757",
+                "browseName": "StartOfOnlineArchive",
+                "nodeClass": "Variable"
+              }
+            ]
+          },
+          {
+            "nodeId": "ns=0;i=32530",
+            "browseName": "Quantities",
+            "nodeClass": "Object",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

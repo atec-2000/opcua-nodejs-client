@@ -1,0 +1,23 @@
+{
+  "name": "opcua-nodejs-client",
+  "version": "1.0.0",
+  "description": "Sample OPC UA client (Node.js) — browses the address space to JSON, then subscribes to live values",
+  "type": "module",
+  "main": "client.js",
+  "scripts": {
+    "start": "node client.js"
+  },
+  "keywords": [
+    "opcua",
+    "opc-ua",
+    "node-opcua",
+    "iiot",
+    "ot",
+    "subscription"
+  ],
+  "author": "Amine Takdjout",
+  "license": "MIT",
+  "dependencies": {
+    "node-opcua": "^2.173.1"
+  }
+}
